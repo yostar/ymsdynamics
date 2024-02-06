@@ -1,17 +1,17 @@
 <!-- YOU CAN DELETE EVERYTHING IN THIS PAGE -->
 
-<div class="flex h-screen text-center font-thin bg-white">
+<div class="flex h-screen text-center font-thin ">
 	<div class="m-auto">
 	  
 		<div class="text-7xl font-thin">
-		<img class="scale-75 -ml-1 sm:-ml-5" src="/favicon.png"/>
+			<img alt="YMS Dynamics" class="scale-75 -ml-1 sm:-ml-5 rounded-full bg-white py-11 shadow-xl" src="/favicon.png"/>
 	  </div>
 	  
 	  <p class="text-black/50">Current Portfolio</p>
 	  
 	  <section class="my-4">
 	  		
-			<div class="logo-cloud grid-cols-1 md:!grid-cols-4 gap-0.5 [&>.logo-item]:bg-white">
+			<div class="logo-cloud grid-cols-1 md:!grid-cols-4 gap-0.5">
 				
 				<a class="logo-item px-4" href="https://uberflip.com">
 					<span>

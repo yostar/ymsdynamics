@@ -1,5 +1,8 @@
 <script>
 	import '../app.postcss';
-</script>
+	import { AppShell } from '@skeletonlabs/skeleton';
 
+</script>
+<AppShell>
 <slot />
+</AppShell>
