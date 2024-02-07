@@ -4,10 +4,10 @@
 	<div class="m-auto">
 	  
 		<div class="text-7xl font-thin">
-			<img alt="YMS Dynamics" class="scale-75 -ml-1 sm:-ml-5 rounded-full bg-white py-11 shadow-xl" src="/favicon.png"/>
+			<img alt="YMS Dynamics" class="scale-75 -ml-1 sm:-ml-5 rounded-full bg-white py-11 shadow-2xl shadow-white" src="/favicon.png"/>
 	  </div>
 	  
-	  <p class="text-black/50">Current Portfolio</p>
+	  <p class="text-black/50">Active Portfolio</p>
 	  
 	  <section class="my-4">
 	  		
