@@ -1,4 +1,9 @@
-<div class="bg fixed w-screen h-screen z-[-1] opacity-10 top-0 left-0"></div>
+<script>
+    import { base } from '$app/paths';
+    let url = base + '/3d-lightbulb.jpeg';
+</script>
+
+<div style="background-image: url({url})" class="bg-cover fixed w-screen h-screen z-[-1] opacity-10 top-0 left-0"></div>
 
 <div class="flex h-screen text-center font-thin ">
 	<div class="m-auto">
