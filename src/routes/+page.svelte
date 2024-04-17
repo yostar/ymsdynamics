@@ -1,13 +1,17 @@
-<!-- YOU CAN DELETE EVERYTHING IN THIS PAGE -->
+<div class="bg fixed w-screen h-screen z-[-1] opacity-10 top-0 left-0"></div>
 
 <div class="flex h-screen text-center font-thin ">
 	<div class="m-auto">
 	  
-		<div class="text-7xl font-thin">
-			<img alt="YMS Dynamics" class="scale-75 -ml-1 sm:-ml-5 rounded-full bg-white py-11 shadow-2xl shadow-white" src="/favicon.png"/>
+		<div class="text-7xl font-thin mb-12">
+			
+			<!--
+				<img alt="YMS Dynamics" class="scale-75 -ml-1 sm:-ml-5 rounded-full bg-white py-11 shadow-2xl shadow-white" src="/favicon.png"/>
+				//-->
+				YMS Dynamics Inc.
 	  </div>
 	  
-	  <p class="text-black/50">Active Portfolio</p>
+	  <p class="text-black/50 mb-3">Active Portfolio</p>
 	  
 	  <section class="my-4">
 	  		
@@ -32,9 +36,9 @@
 					</span>
 				</a>
 
-				<a class="logo-item px-4" href="https://www.whosinit.com">
+				<a class="logo-item px-4" href="https://www.ether.fi">
 					<span>
-						<img width="120" src="https://www.whosinit.com/images/whosinit-text-logo.png"/>
+						<img width="120" src="https://miro.medium.com/v2/resize:fit:362/1*adjpByaZZwyy4xRKqHkqLQ.png"/>
 					</span>
 				</a>
 			
@@ -42,4 +46,5 @@
 
 		</section>
 	</div>
+
 </div>
