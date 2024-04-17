@@ -11,7 +11,7 @@
 				YMS Dynamics Inc.
 	  </div>
 	  
-	  <p class="text-black/50 mb-3">Active Portfolio</p>
+	  <p class="text-black/50 mb-3 text-2xl">Active Portfolio</p>
 	  
 	  <section class="my-4">
 	  		
@@ -44,6 +44,13 @@
 			
 			</div>
 
+			<div class="mt-3 logo-cloud grid-cols-1 md:!grid-cols-4 gap-0.5 text-black/70 text-sm">
+				<span>Martech</span>
+				<span>Transportation</span>
+				<span>Healthtech</span>
+				<span>Crypto</span>
+			
+			</div>
 		</section>
 	</div>
 
