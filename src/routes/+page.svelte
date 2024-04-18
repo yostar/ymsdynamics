@@ -51,7 +51,7 @@
 
 			<div class="mt-3 logo-cloud grid-cols-1 md:!grid-cols-4 gap-0.5 text-black/70 text-sm">
 				<span>Martech</span>
-				<span>Transportation</span>
+				<span>Transportech</span>
 				<span>Healthtech</span>
 				<span>Crypto</span>
 			
