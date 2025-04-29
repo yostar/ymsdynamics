@@ -20,7 +20,7 @@
 	  
 	  <section class="my-4">
 	  		
-			<div class="logo-cloud grid-cols-1 md:!grid-cols-4 gap-0.5">
+			<div class="logo-cloud grid-cols-1 md:!grid-cols-5 gap-0.5">
 				
 				<a target="_blank" class="logo-item px-4" href="https://uberflip.com">
 					<span>
@@ -47,16 +47,26 @@
 					</span>
 				</a>
 			
+				<a target="_blank" class="logo-item px-4" href="https:/vendingvillage.com">
+					<span>
+						<img width="120" src="https://agent.vendingvillage.com/logo-words.png"/>
+					</span>
+				</a>
 			</div>
 
-			<div class="mt-3 logo-cloud grid-cols-1 md:!grid-cols-4 gap-0.5 text-black/70 text-sm">
+			<div class="mt-3 logo-cloud grid-cols-1 md:!grid-cols-5 gap-0.5 text-black/70 text-sm">
 				<span>Martech</span>
 				<span>Transportech</span>
 				<span>Healthtech</span>
 				<span>Crypto</span>
+				<span>Marketplace</span>
 			
 			</div>
+
 		</section>
 	</div>
 
+	<div class="absolute bottom-0 w-full p-8">
+		&copy; {new Date().getFullYear()} YMS Dynamics Inc. All rights reserved.
+	</div>
 </div>
