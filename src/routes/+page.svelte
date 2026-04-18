@@ -20,44 +20,54 @@
 	  
 	  <section class="my-4">
 
-		<div class="logo-cloud grid-cols-2 md:!grid-cols-5 gap-0.5">
+		<div class="grid grid-cols-2 md:grid-cols-5 gap-0.5">
 
-			<a target="_blank" class="logo-item !flex-col gap-2 px-4 py-3" href="https://www.busbud.com">
-				<span class="flex items-center justify-center h-12">
-					<img width="120" src="https://www.busbud.com/dscl/7.21.4/images/BrandLogo/LogoBusbud/LogoBusbud.svg#root"/>
-				</span>
-				<span class="text-sm">Transportech</span>
-			</a>
-
-			<a target="_blank" class="logo-item !flex-col gap-2 px-4 py-3" href="https://endorhealth.com">
-				<span class="flex items-center justify-center h-12">
-					<img width="90" src="https://assets-global.website-files.com/64c93eafed962a0e3b78e374/64c94593cfde4926a7c26a34_endor.svg"/>
-				</span>
-				<span class="text-sm">Healthtech</span>
-			</a>
-
-			<a target="_blank" class="logo-item !flex-col gap-2 px-4 py-3" href="https://www.ether.fi">
-				<span class="flex items-center justify-center h-12">
-					<img width="120" src="https://miro.medium.com/v2/resize:fit:362/1*adjpByaZZwyy4xRKqHkqLQ.png"/>
-				</span>
-				<span class="text-sm">Crypto</span>
-			</a>
-
-			<a target="_blank" class="logo-item !flex-col gap-2 px-4 py-3" href="https://vendingvillage.com">
-				<span class="flex items-center justify-center h-12">
-					<img width="140" src="https://agent.vendingvillage.com/logo-words.png"/>
-				</span>
-				<span class="text-sm">Marketplace</span>
-			</a>
-
-			<a target="_blank" class="logo-item !flex-col gap-2 px-4 py-3" href="https://www.withtrusty.com">
-				<span class="flex items-center justify-center h-12">
-					<span style="background: #1e3432;padding:6px;border-radius: 6px;">
-						<img width="90" src="https://cdn.prod.website-files.com/67f812f6d1d92485f503bbeb/6829ca22df908935fa524588_trusty-logo.svg"/>
+			<div class="flex flex-col items-center gap-2">
+				<a target="_blank" class="logo-item w-full px-4 py-6" href="https://www.busbud.com">
+					<span class="flex items-center justify-center h-12 w-full">
+						<img width="120" src="https://www.busbud.com/dscl/7.21.4/images/BrandLogo/LogoBusbud/LogoBusbud.svg#root"/>
 					</span>
-				</span>
-				<span class="text-sm">Fintech</span>
-			</a>
+				</a>
+				<span class="text-black/70 text-sm">Transportech</span>
+			</div>
+
+			<div class="flex flex-col items-center gap-2">
+				<a target="_blank" class="logo-item w-full px-4 py-6" href="https://endorhealth.com">
+					<span class="flex items-center justify-center h-12 w-full">
+						<img width="90" src="https://assets-global.website-files.com/64c93eafed962a0e3b78e374/64c94593cfde4926a7c26a34_endor.svg"/>
+					</span>
+				</a>
+				<span class="text-black/70 text-sm">Healthtech</span>
+			</div>
+
+			<div class="flex flex-col items-center gap-2">
+				<a target="_blank" class="logo-item w-full px-4 py-6" href="https://www.ether.fi">
+					<span class="flex items-center justify-center h-12 w-full">
+						<img width="120" src="https://miro.medium.com/v2/resize:fit:362/1*adjpByaZZwyy4xRKqHkqLQ.png"/>
+					</span>
+				</a>
+				<span class="text-black/70 text-sm">Crypto</span>
+			</div>
+
+			<div class="flex flex-col items-center gap-2">
+				<a target="_blank" class="logo-item w-full px-4 py-6" href="https://vendingvillage.com">
+					<span class="flex items-center justify-center h-12 w-full">
+						<img width="140" src="https://agent.vendingvillage.com/logo-words.png"/>
+					</span>
+				</a>
+				<span class="text-black/70 text-sm">Marketplace</span>
+			</div>
+
+			<div class="flex flex-col items-center gap-2">
+				<a target="_blank" class="logo-item w-full px-4 py-6" href="https://www.withtrusty.com">
+					<span class="flex items-center justify-center h-12 w-full">
+						<span style="background: #1e3432;padding:6px;border-radius: 6px;">
+							<img width="90" src="https://cdn.prod.website-files.com/67f812f6d1d92485f503bbeb/6829ca22df908935fa524588_trusty-logo.svg"/>
+						</span>
+					</span>
+				</a>
+				<span class="text-black/70 text-sm">Fintech</span>
+			</div>
 
 		</div>
 
