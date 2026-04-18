@@ -72,7 +72,12 @@
 		</div>
 
 	</section>
+
+	  <section class="mt-20">
+		<a href="mailto:yoav@ymsdynamics.com" class="text-black/60 hover:text-black/90 transition-colors text-sm bg-white/60 hover:bg-white/80 backdrop-blur-sm px-4 py-2 rounded-full">inquiries</a>
+	  </section>
 	</div>
+
 
 	<div class="absolute bottom-0 w-full p-8">
 		&copy; {new Date().getFullYear()} YMS Dynamics Inc. All rights reserved.
